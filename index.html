@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Padmaja Ningappa Bill</title>
+<meta name="description" content="Portfolio of Padmaja Ningappa Bill, MCA student and full stack and AI/ML developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#101010;--card:#18181b;--raise:#242429;--line:#3a3a40;--text:#fff;--soft:#b9b9c0;--tint:#9fd0d3}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--text);font:16px/1.7 Montserrat,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--tint);outline-offset:3px}
+[hidden]{display:none!important}
+#progress{position:fixed;z-index:3;top:0;left:0;height:2px;width:100%;background:var(--tint);transform:scaleX(0);transform-origin:left}
+nav{position:fixed;z-index:2;top:20px;left:50%;transform:translateX(-50%);display:flex;padding:5px 8px;border:1px solid var(--line);border-radius:99px;background:#18181be6;max-width:calc(100vw - 20px)}
+nav a{padding:7px 19px;border-radius:99px;text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap;transition:background .25s,color .25s}
+nav a:hover{background:var(--raise)}
+nav a.on{background:#fff;color:#101010}
+section{padding:110px 20px 40px;max-width:1140px;margin:auto}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,56px);text-align:center;margin-bottom:56px}
+.card{background:var(--card);border-radius:14px;padding:32px}
+#home{min-height:100svh;display:grid;place-items:center;padding-block:100px}
+.hello{max-width:620px}
+.who{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.face{width:78px;aspect-ratio:1;border-radius:50%;border:1px solid #888;display:grid;place-items:center;font-size:32px;font-weight:600;background:var(--raise);flex:none;overflow:hidden}
+.face img{width:100%;height:100%;object-fit:cover}
+.who h1{font-size:25px}.who p{font-size:17px}
+.hello>p{color:var(--soft)}.hello b{color:#fff}
+.links{display:flex;justify-content:center;gap:12px;margin-top:28px;flex-wrap:wrap}
+.links a,.btn{border:1px solid var(--line);border-radius:99px;padding:9px 20px;text-decoration:none;font-weight:600;font-size:15px;background:var(--raise);transition:background .2s,color .2s}
+.links a:hover,.btn:hover{background:#fff;color:#101010}
+.links a.main{background:#fff;color:#101010}
+
+.hello .links{gap:9px}.hello .links a{padding-inline:15px}
+#highlights{max-width:800px}
+.tabs{display:flex;gap:4px;margin-bottom:4px}
+.tabs button{flex:1;border:0;background:none;padding:14px 8px;border-radius:8px;font-weight:500}
+.tabs button:hover{background:#1c1c20}
+.tabs [aria-selected=true]{background:var(--raise)}
+.panel{min-height:350px}
+.panel h3{font-size:18px;margin-bottom:4px}
+.panel ul,.panel ol{padding-left:20px;color:var(--soft)}
+.panel ul{margin:10px 0 24px}.panel li{margin-bottom:9px}.panel li b{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:22px}
+.stats b{display:block;font-size:34px;line-height:1.2}
+.soft{color:var(--soft)}
+.now{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;height:130px;margin:14px 0}
+.now div{display:flex;flex-direction:column;justify-content:end;text-align:center;font-size:14px;line-height:1.35}
+.now i{display:block;background:var(--tint);border-radius:4px 4px 0 0;margin-top:5px}
+.now .q i{background:none;border:1px dashed var(--soft);border-bottom:0;height:45px}
+.picks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.picks button{border:1px solid var(--line);background:none;border-radius:8px;padding:10px 4px;font-weight:600}
+.picks button:enabled:hover{background:var(--raise)}
+.picks button:disabled{opacity:.45;cursor:default}.picks button.right:disabled{background:#fff;color:#101010;opacity:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px}
+
+.project{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;margin-bottom:96px;perspective:1100px}
+.shot{border:0;padding:0;background:none;display:block;width:100%;border-radius:12px;transform:rotateY(14deg);transition:transform .35s ease-out;box-shadow:-9px 9px 0 -1px #1f1f23,-9px 9px 0 0 #444;cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.project:nth-child(even) .shot{order:2;transform:rotateY(-14deg);box-shadow:9px 9px 0 -1px #1f1f23,9px 9px 0 0 #444}
+.project:nth-child(even) .about{text-align:right}.project:nth-child(even) .tags{justify-content:flex-end}
+.project h3{font-size:25px;margin-bottom:10px}.project p{color:var(--soft)}
+.go{display:flex;gap:10px;margin-top:18px}.project:nth-child(even) .go{justify-content:flex-end}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px;list-style:none;padding:0}
+.tags li{background:#1d2a2b;color:var(--tint);border-radius:99px;padding:3px 13px;font-size:14px;font-weight:500}
+
+.know{display:grid;grid-template-columns:1fr 2fr;gap:36px}
+.know dt{font-weight:700;font-size:15px}.know dd{color:var(--soft);font-size:15px;border-bottom:1px solid #29292e;padding-bottom:12px;margin-bottom:12px}
+.know dd:last-child{border:0;margin:0;padding:0}
+.know p{color:var(--soft);margin-bottom:16px}
+.end{max-width:760px;margin:auto;text-align:center}
+.mail{margin-top:20px}.mail a{font-weight:600;overflow-wrap:anywhere}
+.end .face{width:130px;font-size:52px;margin:0 auto 18px}.end h2{font-size:29px;margin-bottom:6px}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:40px 20px 30px}
+#up{position:fixed;right:24px;bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--raise);opacity:0;pointer-events:none;transition:opacity .2s}
+#up.on{opacity:1;pointer-events:auto}
+dialog{border:0;background:none;padding:16px;max-width:min(1240px,100vw);margin:auto}
+dialog::backdrop{background:#000d}
+dialog img{display:block;max-width:100%;max-height:82vh;border-radius:10px;border:1px solid var(--line);margin-bottom:12px}
+dialog form{text-align:center}
+
+@media(max-width:760px){
+#up{display:none}
+nav{top:12px;padding:4px}nav a{padding:7px 10px;font-size:13px}
+.project{grid-template-columns:1fr;gap:28px;margin-bottom:72px}
+.project:nth-child(even) .shot{order:0}.project:nth-child(even) .about{text-align:left}.project:nth-child(even) .tags,.project:nth-child(even) .go{justify-content:flex-start}
+.know{grid-template-columns:1fr;gap:18px}.card{padding:24px 20px}
+.tabs button{font-size:14px;padding:12px 4px}.stats b{font-size:25px}.stats{gap:12px;font-size:14px}
+h2{margin-bottom:36px}
+}
+@media(max-width:430px){.tabs{display:grid;grid-template-columns:1fr 1fr}.picks{grid-template-columns:1fr 1fr}nav a{padding:7px 8px;font-size:12.5px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<nav aria-label="Sections"><a href="#home" class="on">Home</a><a href="#highlights">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="home"><div class="card hello">
+  <div class="who"><div class="face" aria-hidden="true">P</div><div><h1>Padmaja Ningappa Bill</h1><p>Full Stack and AI/ML Developer</p></div></div>
+  <p>I'm an MCA student at <b>BMS College of Engineering, Bengaluru</b>. I build and deploy web apps and machine learning projects for real problems: animal rescue, food donation, maternal health, campus placements and safer roads.</p>
+  <div class="links"><a class="main" href="#projects">View projects</a><a class="resume" hidden>Resume</a></div>
+</div></section>
+
+<section id="highlights" aria-label="Education and more">
+  <div class="tabs" role="tablist" aria-label="Education and more"></div>
+  <div class="card panel" data-tab="Certification"><h3>Full Stack Web Development</h3><p class="soft">Apponix Technologies, 2023 to 2024</p><ul><li>ReactJS, Node.js and MySQL</li></ul></div>
+  <div class="card panel" data-tab="Research"><h3>Trust and threat checks for connected vehicles</h3><p class="soft">Ongoing</p><ul><li>Studies step-by-step reasoning for checking warning messages between vehicles, and for deciding who gives way.</li></ul></div>
+  <div class="card panel" data-tab="Beat my model"><p class="soft">A quick game using real forecasts from TrafficFlow.</p><h3 id="where"></h3><p class="soft" id="cond"></p><div class="now" id="now"></div>
+    <p>How congested will it be next hour? <span class="soft">Hint: the level is about to change.</span></p><div class="picks" id="picks"></div>
+    <div class="row"><p id="say" class="soft" aria-live="polite"></p><button class="btn" id="next" type="button" hidden>Next</button></div></div>
+</section>
+
+<section id="projects"><h2>Projects</h2><div id="list"></div></section>
+
+<section id="skills"><h2>Skills</h2><div class="know">
+  <dl class="card"><dt>Languages</dt><dd>JavaScript, Python, Java, SQL</dd><dt>Frontend</dt><dd>React.js, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3</dd><dt>Backend</dt><dd>Node.js, Express.js, FastAPI, REST APIs, JWT, Java Servlets</dd><dt>Databases</dt><dd>MongoDB Atlas, MySQL</dd><dt>Machine learning</dt><dd>scikit-learn, XGBoost, PyTorch, pandas, NumPy</dd><dt>Tools and cloud</dt><dd>Git, GitHub Actions, Vercel, Render</dd></dl>
+  <div class="card"><p>I work across the full stack: designing the database, building the API and shipping the interface people use.</p><p>On the machine learning side, I compare models with simple baselines and keep the one I can explain. In the Ghat Road project, that meant keeping a clear rule because neither model clearly beat it.</p><p>I also build the parts that make an app dependable: login and roles, input validation, real-time updates and automated tests.</p><p>My full resume is available on request by email.</p><a class="btn resume" hidden>Request Resume</a></div>
+</div></section>
+
+<section id="contact"><div class="card end"><div class="face" aria-hidden="true">P</div><h2>Padmaja Ningappa Bill</h2><p class="soft">Full Stack and AI/ML Developer</p><p class="mail"><span class="soft">Email me at:</span><br><a href="mailto:padmajaningaraj@gmail.com">padmajaningaraj@gmail.com</a></p><div class="links" id="reach"></div></div></section>
+</main>
+<footer>© 2026 Padmaja Ningappa Bill</footer>
+<button id="up" type="button" aria-label="Back to top">↑</button>
+<dialog id="zoom"><img alt=""><form method="dialog"><button class="btn">Close</button></form></dialog>
+
+<script>
+{
+// ============ EDIT ME: anything left empty stays hidden ============
+const LINKS = {
+  GitHub:   'https://github.com/Padmajabill15',   // 'https://github.com/you'
+  LinkedIn: 'https://www.linkedin.com/in/padmajabill',   // 'https://www.linkedin.com/in/you'
+  Email:    'mailto:padmajaningaraj@gmail.com'    // 'mailto:you@example.com'
+};
+const PHOTO  = '';  // 'images/me.jpg'
+const RESUME = 'mailto:padmajaningaraj@gmail.com?subject=Resume%20request&body=Hi%20Padmaja%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20see%20your%20resume.%0A%0AThank%20you';  // opens an email to you; use 'resume.pdf' to share the file directly
+// Each list becomes its own tab once it has an entry, for example:
+// { title:'BCA', detail:'College name, 2023 to 2026', points:['One thing you did'] }
+const EXPERIENCE = [];
+const EDUCATION  = [
+  { title:'Master of Computer Applications (MCA)', detail:'BMS College of Engineering, Bengaluru. 2025 to 2027, pursuing' },
+  { title:'Bachelor of Computer Applications (BCA)', detail:'JSS SMI UG & PG Studies, Dharwad. 2022 to 2025' },
+  { title:'Higher Secondary Certificate (PUC)', detail:'Rashtrotthana Vidya Kendra, Bengaluru. 2021' }
+];
+const PROJECTS = [
+  {"title": "PawRescue: Animal Rescue Platform", "image": "images/pawrescue.jpg", "text": "Connects people who report injured animals with verified NGOs. Reports carry a photo and location, AI suggests the species and how severe the case is, and it escalates automatically if no NGO accepts.", "tags": ["Next.js", "Express", "MongoDB", "FastAPI", "CLIP"], "live": "https://paw-rescue-five.vercel.app", "code": "https://github.com/Padmajabill15/PawRescue"},
+  {"title": "Ghat Road V2X Warning Simulator", "image": "images/ghat.jpg", "text": "Warns drivers about vehicles hidden behind blind hairpin bends, on real road maps from OpenStreetMap. In simulation, roadside units every 500 m cut collisions from about 4 per hour to 0. Verified with 123 unit tests.", "tags": ["Python", "Streamlit", "XGBoost", "OSMnx"], "live": "", "code": "https://github.com/Padmajabill15/ghat_VtoX"},
+  {"title": "PlaceIt: Internship and Placement System", "image": "images/placeit.jpg", "text": "Students find drives they qualify for, apply in one click and track every step, while the college manages companies, applicants and offers. Rules such as CGPA eligibility and deadlines are enforced by the API.", "tags": ["React", "Node.js", "Express", "MySQL"], "live": "https://placeit-nine.vercel.app", "code": "https://github.com/Padmajabill15/Placeit"},
+  {"title": "AnnaSetu: Food Donation Platform", "image": "images/annasetu.jpg", "text": "Donors post surplus food, the best-matched verified NGO accepts it and a volunteer delivers it. Includes photo-based freshness estimates, live tracking and a 7-day demand forecast.", "tags": ["Next.js", "TypeScript", "MongoDB", "Socket.io", "FastAPI"], "live": "", "code": "https://github.com/Padmajabill15/AnnaSetu"},
+  {"title": "SakhiSetu: Maternal Health Triage Support", "image": "images/sakhisetu.jpg", "text": "An offline-ready app in five languages that helps ASHA workers keep records and follow up on pregnancies, plus a separate risk-model benchmark on public data with SHAP explanations. A research prototype, not a diagnostic tool.", "tags": ["Python", "XGBoost", "SHAP", "PWA"], "live": "https://sakhisetu-pwa.vercel.app", "code": "https://github.com/Padmajabill15/sakhisetu"},
+  {"title": "TrafficFlow: Congestion Forecasting", "image": "images/trafficflow.jpg", "text": "Forecasts how congested each road will be one hour ahead and raises alerts through an SQL trigger. Reached 91% accuracy on unseen dates, using simulated traffic data.", "tags": ["Python", "scikit-learn", "SQL", "Streamlit"], "live": "", "code": ""},
+  {"title": "Personalised Course Planner", "image": "images/courses.jpg", "text": "Recommends courses and plans them around a learner's weekly study time, tested on 34,169 real Coursera ratings. Built with P S Sairakshitha.", "tags": ["Fuzzy logic", "Neural networks", "Genetic algorithms"], "live": "", "code": ""}
+];
+// ===================================================================
+const CASES = [[5,"Thu",8,0.22,0.52,0.91,32,0.0,2,2,3,3],[0,"Tue",18,0.51,0.76,0.98,45,0.0,0,3,2,2],[4,"Mon",16,0.31,0.43,0.63,49,0.0,0,1,2,2],[4,"Thu",8,0.23,0.4,0.7,48,0.0,0,1,2,2],[0,"Fri",17,0.33,0.54,0.71,70,0.0,0,1,2,2],[3,"Tue",8,0.21,0.42,0.68,52,0.0,0,1,2,2],[2,"Fri",19,0.68,0.75,0.72,69,0.0,0,1,1,0],[4,"Tue",11,0.79,0.73,0.51,53,0.0,0,1,0,0],[0,"Wed",7,0.2,0.32,0.5,87,0.0,0,1,1,3],[6,"Sun",15,0.33,0.44,0.65,35,3.9,0,1,2,2],[2,"Fri",20,0.68,0.68,0.55,81,0.0,0,1,0,0],[4,"Tue",17,0.57,0.68,0.85,40,0.0,0,2,2,3],[6,"Mon",9,0.27,0.35,0.48,38,0.0,0,0,1,1],[1,"Sun",15,0.53,0.49,0.48,85,3.9,0,0,0,1],[2,"Sat",14,0.44,0.44,0.56,83,19.4,0,1,0,0],[3,"Wed",16,0.44,0.59,0.75,46,0.0,0,2,2,3],[3,"Wed",10,0.63,0.91,0.76,42,0.0,0,2,1,1],[2,"Thu",16,0.21,0.3,0.49,85,0.0,0,0,1,1],[1,"Mon",17,0.33,0.53,0.77,63,0.0,0,2,2,3],[7,"Sat",17,0.62,0.82,0.94,23,0.0,0,2,3,3],[6,"Sat",21,1.13,0.79,0.62,34,3.0,0,1,0,0],[5,"Fri",9,0.37,0.75,0.87,39,0.0,0,2,2,1],[3,"Sun",19,0.66,0.6,0.59,53,0.0,0,1,1,0],[3,"Mon",10,0.68,0.87,0.76,46,0.0,0,2,1,1]];
+const ROADS = ["Ring Road North","Ring Road South","Airport Expressway","Station Road","Tech Park Avenue","University Road","Market Street","Temple Street"];
+const $ = id => document.getElementById(id), all = q => [...document.querySelectorAll(q)];
+const make = (tag,text,cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+
+/* Your details */
+for (const [name,url] of Object.entries(LINKS)) if (url) for (const box of all('.links')) { const a = make('a',name); a.href = url; box.append(a); }
+if (PHOTO) for (const f of all('.face')) { const i = make('img'); i.src = PHOTO; i.alt = ''; f.replaceChildren(i); }
+if (RESUME) for (const a of all('.resume')) { a.href = RESUME; a.hidden = false; }
+for (const [name,items] of [['Education',EDUCATION],['Experience',EXPERIENCE]]) if (items.length) {
+  const p = make('div','','card panel'); p.dataset.tab = name;
+  for (const x of items) { const ul = make('ul'); ul.append(...(x.points||[]).map(t=>make('li',t))); p.append(make('h3',x.title),make('p',x.detail,'soft'),ul); }
+  document.querySelector('.tabs').after(p);
+}
+
+/* Email links: Gmail's compose page on computers, the mail app on phones */
+if (!/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)) for (const a of all('a[href^="mailto:"]')) {
+  const m = new URL(a.href), q = new URLSearchParams({view:'cm',fs:'1',to:m.pathname});
+  if (m.searchParams.get('subject')) q.set('su',m.searchParams.get('subject'));
+  if (m.searchParams.get('body')) q.set('body',m.searchParams.get('body'));
+  a.href = 'https://mail.google.com/mail/?'+q; a.target = '_blank'; a.rel = 'noopener';
+}
+
+/* Tabs */
+const panels = all('.panel'), bar = document.querySelector('.tabs');
+const tabs = panels.map((p,i) => { const b = make('button',p.dataset.tab); b.type = 'button'; b.id = 'tab'+i; p.id = 'panel'+i;
+  b.setAttribute('role','tab'); b.setAttribute('aria-controls',p.id); p.setAttribute('role','tabpanel'); p.setAttribute('aria-labelledby',b.id);
+  b.onclick = () => open(i); bar.append(b); return b; });
+const open = i => { panels.forEach((p,k)=>p.hidden = k!==i); tabs.forEach((b,k)=>{ b.setAttribute('aria-selected',k===i); b.tabIndex = k===i?0:-1; }); };
+bar.onkeydown = e => { const d = {ArrowRight:1,ArrowLeft:-1}[e.key]; if (!d) return; const i = (tabs.indexOf(document.activeElement)+d+tabs.length)%tabs.length; open(i); tabs[i].focus(); };
+open(0);
+
+/* Projects: the picture follows the pointer, and opens large on click */
+PROJECTS.forEach((p,i) => {
+  const row = make('article','','project'), shot = make('button','','shot'), img = make('img'), about = make('div','','about'), tags = make('ul','','tags');
+  img.src = p.image; img.alt = `${p.title} screenshot`; img.width = 1280; img.height = 740; shot.type = 'button'; shot.append(img); shot.setAttribute('aria-label',`Enlarge ${p.title} screenshot`);
+  tags.append(...p.tags.map(t=>make('li',t))); about.append(make('h3',p.title),make('p',p.text),tags);
+  const go = make('div','','go'); for (const [name,url] of [['Live site',p.live],['GitHub',p.code]]) if (url) { const a = make('a',name,'btn'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label',`${name}: ${p.title}`); go.append(a); } if (go.children.length) about.append(go); row.append(shot,about); $('list').append(row);
+  if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches) {
+    row.onpointermove = e => { const b = row.getBoundingClientRect(); shot.style.transform = `rotateY(${((e.clientX-b.left)/b.width-.5)*16}deg) rotateX(${(.5-(e.clientY-b.top)/b.height)*10}deg)`; };
+    row.onpointerleave = () => shot.style.transform = '';
+  }
+  shot.onclick = () => { const z = $('zoom').querySelector('img'); z.src = p.image; z.alt = img.alt; $('zoom').showModal(); };
+});
+$('zoom').onclick = e => { if (e.target === $('zoom')) $('zoom').close(); };
+
+/* Menu, progress line, back to top */
+const links = all('nav a'), parts = links.map(a=>document.querySelector(a.getAttribute('href')));
+const scrolled = () => { const max = document.documentElement.scrollHeight-innerHeight, y = scrollY;
+  $('progress').style.transform = `scaleX(${max>0?y/max:0})`; $('up').classList.toggle('on',y>400);
+  let on = 0; parts.forEach((p,i)=>{ if (p.getBoundingClientRect().top < innerHeight*.4) on = i; }); if (y >= max-4) on = parts.length-1;
+  links.forEach((a,i)=>{ a.classList.toggle('on',i===on); i===on ? a.setAttribute('aria-current','true') : a.removeAttribute('aria-current'); }); };
+addEventListener('scroll',scrolled,{passive:true}); addEventListener('resize',scrolled); scrolled();
+$('up').onclick = () => scrollTo({top:0});
+
+/* Beat the model */
+const LEVELS = ['Low','Moderate','High','Severe'], hh = h => String((h+24)%24).padStart(2,'0')+':00';
+let n = Math.floor(Math.random()*CASES.length), you = 0, bot = 0;
+const score = () => `You ${you}, model ${bot}.`;
+$('picks').append(...LEVELS.map(l=>{ const b = make('button',l); b.type = 'button'; return b; }));
+const deal = () => { const [road,day,h,a,b,c,speed,rain,crash] = CASES[n];
+  $('where').textContent = ROADS[road]; $('cond').textContent = `${day} ${hh(h)}, ${speed} km/h, ${rain?rain+' mm of rain':'dry'}${crash?', incident on the road':''}`;
+  $('now').innerHTML = [[h-2,a],[h-1,b],[h,c]].map(([t,v])=>`<div>${Math.round(v*100)}% full<br>${hh(t)}<i style="height:${Math.min(v,1.15)*70}px"></i></div>`).join('')+`<div class="q">?<br>${hh(h+1)}<i></i></div>`;
+  for (const p of $('picks').children) { p.disabled = false; p.className = ''; } $('next').hidden = true; $('say').textContent = score()+' Moderate starts at 50%, High at 75%, Severe at 95%.'; };
+[...$('picks').children].forEach((p,i)=>p.onclick = () => { const guess = CASES[n][10], truth = CASES[n][11]; you += i===truth; bot += guess===truth;
+  for (const q of $('picks').children) q.disabled = true; $('picks').children[truth].className = 'right';
+  $('say').textContent = `${i===truth?'Correct':'Not quite'}: it became ${LEVELS[truth]}. The model said ${LEVELS[guess]}. ${score()}`; $('next').hidden = false; $('next').focus({preventScroll:true}); });
+$('next').onclick = () => { n = (n+1)%CASES.length; deal(); };
+deal();
+}
+</script>
+</body>
+</html>
